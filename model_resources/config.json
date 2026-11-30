@@ -1,0 +1,15 @@
+{
+    "architecture": "bilstm_luong_dot",
+    "en_vocab_size": 12000,
+    "hi_vocab_size": 12000,
+    "embed_size": 256,
+    "hidden_size": 256,
+    "encoder_hidden_size_per_direction": 128,
+    "num_layers": 2,
+    "max_len": 40,
+    "dropout": 0.3,
+    "pad_id": 0,
+    "unk_id": 1,
+    "sos_id": 2,
+    "eos_id": 3
+}
